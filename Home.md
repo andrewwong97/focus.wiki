@@ -1,4 +1,4 @@
-Here are the questions I attempted to answer. This repository includes some of my final programs written for this project (#5, 6).
+### Here are the questions I attempted to answer. This repository includes some of my final programs written for this project (#5, 6).
 
 
 	1.	Does there exist a model for holistic admissions? 
